@@ -1,5 +1,24 @@
 [
   {
+    "at": "2026-12-07T17:00:18.540Z",
+    "summary": "Aggiornamento da wrbuste.it: 2 nuovi",
+    "added": 2,
+    "changed": 0,
+    "removed": 0,
+    "items": [
+      {
+        "t": "add",
+        "name": "Buste protettive in POLIPROPILENE, film 80 e 100 micron, a basso rilascio di acidi, SENZA risvolto NÉ adesivo",
+        "cat": "musica"
+      },
+      {
+        "t": "add",
+        "name": "FORMATO",
+        "cat": "musica"
+      }
+    ]
+  },
+  {
     "at": "2026-11-03T19:07:39.109Z",
     "summary": "Importazione iniziale: 134 formati",
     "added": 134,
